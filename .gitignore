@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.monitor_state.json
+monitor.log
+new_leads.jsonl
+inbox.md
+bounty-fixes/
